@@ -21,10 +21,10 @@ navigation:                     # accepts {file, title, url, icon}
   - {file: "cv.md"}
 
 external:                       # accepts {file, title, url, icon}
-  - {icon: toggle, url: "javascript:toggle()"}
+  - {title: "Toggle colour theme", icon: toggle, url: "javascript:toggle()"}
   - {title: GitHub, icon: github, url: "https://github.com/JoshC8C7"}
   - {title: Subscribe, icon: rss, url: "/feed.xml"}
-  - {icon: magnify, url: "javascript:search()"}
+  - {title: "Search", icon: magnify, url: "javascript:search()"}
 
 comments:
 #  disqus_shortname: ""         # see https://disqus.com
