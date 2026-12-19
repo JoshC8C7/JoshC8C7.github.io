@@ -1,0 +1,180 @@
+body
+  -webkit-text-size-adjust: 100%
+  > header
+    -webkit-font-smoothing: antialiased
+
+.hero
+  margin: .5em 0 -.5em
+  img
+    max-width: 40%
+
+.hero + hr::before
+  display: block
+  position: absolute
+  background: #46f
+  content: ""
+  width: 3em
+  height: 3px
+  margin-top: -2px
+
+header.hero, .archive header
+  display: flex
+  justify-content: space-between
+  align-items: center
+  flex-wrap: wrap
+
+.archive
+  h2
+    font-size: 1.3em
+    margin: .2em 0
+  hr
+    margin: 1em 0
+
+.video
+  width: 100%
+  height: auto
+  aspect-ratio: 16 / 9
+
+.hover nav:has(svg) a:hover
+  color: gray(100)
+  box-shadow: none
+
+.hover:has(nav + nav) h1
+  font-size: 1.6em
+  width: 100%
+  margin: .1em 0 .6em
+
+.button a
+  display: inline-block
+  font-size: 1.1em
+  font-weight: inherit
+  background: #67f
+  color: #fff
+  margin: .5em 0 .75em
+  padding: .25em .8em
+  border-radius: 6px
+  &:hover
+    background: light(30, 30)
+    box-shadow: none
+
+.search
+  max-width: 54em
+  max-height: 75%
+  header
+    display: flex
+    align-items: center
+    justify-content: space-between
+  > header
+    margin: 0 2em
+    padding-bottom: .8em
+    border-bottom: 2px solid #57f
+  a
+    font-size: 1.2em
+    font-weight: bold
+    box-shadow: none
+  input
+    width: 100%
+    background: inherit
+    font: inherit
+    font-size: 1em
+    padding: 0 1em
+    border: none
+    border-radius: 6px
+    outline: none
+  article
+    padding: .8em 2em
+    border-bottom: 1px solid gray(20%)
+    transition: .2s
+    overflow: auto
+    &:last-of-type
+      border-bottom: none
+    &:hover
+      background: gray(10%)
+      cursor: pointer
+
+.pagination
+  a
+    margin: 0
+    padding: .2em 0
+    font-size: 1.15em
+    line-height: 1.35
+  small
+    display: block
+    margin-bottom: .4em
+    color: #69f
+    font-size: .75rem
+    letter-spacing: .12em
+  a:nth-child(1)
+    text-align: left
+    margin-right: auto
+  a:nth-child(2)
+    text-align: right
+    margin-left: auto
+
+.katex-display
+  overflow: auto hidden
+
+.rouge-table, .gist
+  pre, tr, td
+    background: inherit!important
+    font-size: inherit
+    color: inherit
+    border: none
+    margin: 0 1.5em 0 0
+    padding: 0
+
+.highlight
+  .w
+    color: #c9d1d9
+    background: #161b22
+
+  .k, .kd, .kn, .kp, .kr, .kt, .kv
+    color: #ff7b72
+
+  .gr
+    color: #f0f6fc
+
+  .gd
+    color: #ffdcd7
+    background: #67060c
+
+  .nb, .nc, .no, .nn
+    color: #ffa657
+
+  .sr, .na, .nt
+    color: #7ee787
+
+  .gi
+    color: #aff5b4
+    background: #033a16
+
+  .kc, .l, .ld, .m, .mb, .mf, .mh, .mi, .il, .mo, .mx, .sb, .bp, .ne, .nl, .py, .nv, .vc, .vg, .vi, .vm, .o, .ow
+    color: #79c0ff
+
+  .gh, .gu
+    color: #1f6feb
+    font-weight: bold
+
+  .s, .sa, .sc, .dl, .sd, .s2, .se, .sh, .sx, .s1, .ss
+    color: #a5d6ff
+
+  .nd, .nf, .fm
+    color: #d2a8ff
+
+  .err
+    color: #f0f6fc
+    background-color: #8e1519
+
+  .c, .ch, .cd, .cm, .cp, .cpf, .c1, .cs, .gl, .gt
+    color: #8b949e
+
+  .ni, .si
+    color: #c9d1d9
+
+  .ge
+    color: #c9d1d9
+    font-style: italic
+
+  .gs
+    color: #c9d1d9
+    font-weight: bold

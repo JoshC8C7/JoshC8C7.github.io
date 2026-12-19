@@ -1,0 +1,144 @@
+@function gray($a)
+  @return rgba(51%, 53%, 59%, $a)
+
+@function light($a, $b)
+  @return light-dark(hsl(235deg, 18%, $a + 1%), hsl(230deg, 18%, $b + 1%))
+
+body
+  font: calc(0.8rem + 0.2vw)/1.6 "PT Sans", system-ui, sans-serif
+  background: light(100, 16)
+  color: light(6, 100)
+  color-scheme: light dark
+  display: flex
+  flex-direction: column
+  min-height: 100svh
+  margin: 0
+  box-sizing: border-box
+  > *
+    padding: clamp(1.5em, 4vw, 1.75em) max(1.5em, 42% - 16rem)
+    box-shadow: 0 -1px gray(12%)
+
+body > header, body > footer
+  display: flex
+  flex-wrap: wrap
+  justify-content: space-between
+  align-items: center
+  background: light(21, 17)
+  color: white
+  nav
+    display: flex
+    flex-wrap: wrap
+    gap: 0 2.5em
+    margin: .5em 0
+    svg
+      font-size: 1.1em
+      vertical-align: sub
+
+body > header h1
+  font-size: 1.4em
+  margin: .4em 0
+
+article, main
+  flex-grow: 1
+  h1
+    font: 500 2em/1.1 Georgia, serif
+    letter-spacing: -.02em
+    margin: .2em 0
+
+p
+  text-align: justify
+  hyphens: auto
+
+a
+  color: light-dark(#46f, #38f)
+  transition: .2s ease
+  box-shadow: 0 2px transparent
+  text-decoration: inherit
+  &:hover
+    box-shadow: 0 2px
+  body > header &, footer &, nav &
+    font-weight: bold
+  header &, footer &, nav &:not(:hover)
+    color: inherit
+
+hr
+  border: 1px solid gray(25%)
+  border-bottom: none
+  margin: 1.5em 0
+
+blockquote
+  background: #46f1
+  color: light-dark(#006, #eef)
+  border-left: 3px solid #47fa
+  padding: 1px 1.5em
+
+blockquote, figure
+  margin: 1.25em 0
+
+img
+  max-width: 100%
+  height: auto
+  margin: .5em 0
+  border-radius: 4px
+
+img[src$=".svg"]
+  width: 100%
+  height: auto
+
+mark
+  background: light-dark(#ddf, #347)
+  color: light-dark(#02b, #eef)
+  border-radius: 4px
+  font-weight: bold
+
+li
+  margin: .3em 0
+
+table
+  display: inline-block
+  max-width: 100%
+  overflow-y: auto
+  border-collapse: collapse
+  border-radius: 2px
+
+th, td
+  padding: .5em 1em
+  border: 1px solid gray(25%)
+
+thead, tr:hover
+  background: gray(12%)
+
+pre
+  font-size: .85em
+  background: light(30, 24)
+  color: white
+  border-radius: 5px
+  margin: 1.5em 0
+  padding: .8em 1.2em
+  overflow-x: auto
+
+code:not(pre code)
+  font-size: .9em
+  background: gray(22%)
+  border-radius: 3px
+  margin: 0 .1em
+  padding: .2em .4em
+
+header time, nav time
+  color: light-dark(#666d7c, #a1abba)
+
+iframe
+  max-width: 100%
+  border: 0
+
+dialog[open]
+  width: calc(100% - 1.5em)
+  margin: 3em auto
+  padding: 1em 0
+  border: 1px solid #fff1
+  border-radius: 10px
+  box-shadow: 0 0 4em #0004
+  overflow: auto
+  &::backdrop
+    background: transparent
+    backdrop-filter: blur(10px)

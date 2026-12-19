@@ -1,0 +1,20 @@
+---
+layout: default
+title: "Blog"
+---
+
+<main>
+  {% include meta.html post=page %}
+  <nav class="archive" aria-label="Blog posts">
+    {% for post in site.posts %}
+      <article>
+        <header>
+          <h2><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></h2>
+        </header>
+      </article>
+      {% unless forloop.last %}<hr>{% endunless %}
+    {% else %}
+      <p>No posts yet.</p>
+    {% endfor %}
+  </nav>
+</main>
